@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 1ce86a06e3ef4f84f89d428497a2ea02
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - idleState: {fileID: 11400000, guid: 73a9777c88ffb994397e6963eca7081c, type: 2}
+  - attackState: {fileID: 11400000, guid: 54f009857b96a8e4fa3cda39f05493c7, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
